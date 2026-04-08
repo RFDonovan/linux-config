@@ -1,0 +1,172 @@
+/* Pikabar-inspired waybar theme */
+/* Dark near-black background, pill modules, cyan-purple accents */
+
+* {
+    font-family: Roboto, "Iosevka Nerd Font Propo", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #0E0F10;
+    color: #F0F1E0;
+    border: none;
+}
+
+/* Remove default button styling */
+button {
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* ── Workspace pills (center) ── */
+#workspaces {
+    background: transparent;
+    margin: 6px 0;
+    padding: 0 4px;
+}
+
+#workspaces button {
+    background-color: #323334;
+    color: transparent;
+    border-radius: 10px;
+    min-width: 16px;
+    min-height: 8px;
+    margin: 0 3px;
+    padding: 0 0 0 0;
+    transition: all 300ms ease;
+}
+
+#workspaces button.active {
+    background: linear-gradient(90deg, #0DB7D4, #9778D0);
+    min-width: 44px;
+}
+
+#workspaces button:hover {
+    background-color: #565758;
+    box-shadow: none;
+}
+
+/* ── Shared module styling ── */
+#cpu,
+#temperature,
+#memory,
+#network,
+#bluetooth,
+#battery,
+#backlight,
+#pulseaudio,
+#clock,
+#tray {
+    background-color: #1A1B1C;
+    border-radius: 18px;
+    padding: 2px 12px;
+    margin: 4px 2px;
+    color: #D8D9CA;
+}
+
+/* ── Left modules (system info) ── */
+#cpu {
+    color: #0DB7D4;
+}
+
+#temperature {
+    color: #A3A485;
+}
+
+#temperature.critical {
+    color: #A5A9ED;
+}
+
+#memory {
+    color: #9778D0;
+}
+
+/* ── Right modules ── */
+#tray {
+    padding: 2px 8px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+#network {
+    color: #0DB7D4;
+}
+
+#network.disconnected {
+    color: #565758;
+}
+
+#bluetooth {
+    color: #0DB7D4;
+}
+
+#bluetooth.disabled {
+    color: #565758;
+}
+
+#battery {
+    color: #A3A485;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: #0DB7D4;
+}
+
+#battery.warning:not(.charging) {
+    color: #B9BCF1;
+}
+
+@keyframes blink {
+    to {
+        color: #A5A9ED;
+        background-color: #262728;
+    }
+}
+
+#battery.critical:not(.charging) {
+    color: #A5A9ED;
+    animation-name: blink;
+    animation-duration: 1s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#backlight {
+    color: #A3A485;
+}
+
+#pulseaudio {
+    color: #B5B69D;
+}
+
+#pulseaudio.muted {
+    color: #565758;
+}
+
+#clock {
+    color: #F0F1E0;
+    font-weight: 500;
+}
+
+#custom-power {
+    background-color: #1A1B1C;
+    border-radius: 18px;
+    padding: 2px 12px;
+    margin: 4px 2px;
+    color: #A5A9ED;
+}
+
+#custom-power:hover {
+    background-color: #323334;
+    color: #F0F1E0;
+}

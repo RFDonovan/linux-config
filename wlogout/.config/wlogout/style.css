@@ -1,0 +1,94 @@
+* {
+    background-image: none;
+    box-shadow: none;
+    font-family: Roboto, "Iosevka Nerd Font Propo", sans-serif;
+    font-size: 14px;
+}
+
+window {
+    background-color: rgba(14, 15, 16, 0.85);
+}
+
+button {
+    background-color: #1A1B1C;
+    border: 2px solid #323334;
+    border-radius: 20px;
+    margin: 10px;
+    color: #D8D9CA;
+    text-decoration-color: #D8D9CA;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 35%;
+    min-width: 70px;
+    min-height: 70px;
+    transition: all 200ms ease;
+}
+
+button:focus,
+button:active,
+button:hover {
+    background-color: #262728;
+    border-color: #0DB7D4;
+    color: #F0F1E0;
+    outline-style: none;
+}
+
+#lock {
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"));
+}
+
+#lock:focus,
+#lock:active,
+#lock:hover {
+    border-color: #0DB7D4;
+}
+
+#logout {
+    background-image: image(url("/usr/share/wlogout/icons/logout.png"));
+}
+
+#logout:focus,
+#logout:active,
+#logout:hover {
+    border-color: #9778D0;
+}
+
+#suspend {
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"));
+}
+
+#suspend:focus,
+#suspend:active,
+#suspend:hover {
+    border-color: #A3A485;
+}
+
+#reboot {
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"));
+}
+
+#reboot:focus,
+#reboot:active,
+#reboot:hover {
+    border-color: #B5B69D;
+}
+
+#shutdown {
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"));
+}
+
+#shutdown:focus,
+#shutdown:active,
+#shutdown:hover {
+    border-color: #A5A9ED;
+}
+
+#hibernate {
+    background-image: image(url("/usr/share/wlogout/icons/hibernate.png"));
+}
+
+#hibernate:focus,
+#hibernate:active,
+#hibernate:hover {
+    border-color: #B9BCF1;
+}
